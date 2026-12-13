@@ -5,7 +5,7 @@ This project uses machine learning to predict the likelihood of a heart attack b
 ## Project Structure
 - `ml-model/heart-attact-prediction.ipynb`: Main notebook containing all code for data loading, preprocessing, visualization, model training, and evaluation.
 - `ml-model/requirements.txt`: List of required Python packages.
-- `ml-model/heart_attack_model.pkl`: Trained Random Forest model for heart attack prediction.
+- `ml-model/heart_attack_model.pkl`: Trained Random Forest & Xg boost model for heart attack prediction.
 
 ## Features
 - Loads and analyzes a heart attack dataset from Kaggle.
